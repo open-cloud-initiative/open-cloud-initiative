@@ -1,1 +1,1 @@
-# open-cloud-initiative
+# Open Cloud Initiative
